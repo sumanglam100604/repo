@@ -1,0 +1,385 @@
+*{
+    box-sizing: border-box;
+    font-family: Arial sans-serif;
+    
+}
+.container
+{
+    width:100%;
+}
+
+.head
+{
+    height: 100px;    
+    display: flex;
+    box-sizing: border-box;
+    background-color:white;
+}
+
+
+.head>section
+{
+  flex:1;
+}
+.logo
+{
+    width: 30%;
+    height: auto;
+    display: flex;
+}
+.logo>section
+{
+    flex: 1;
+}
+.logo h1 
+{
+    color: brown;
+   line-height: 5px;
+}
+
+.logo p{
+    color: brown;
+    font-weight: bold;
+}
+.navbar
+{
+    margin-top: 30px;
+}
+
+.navbar a
+{
+   text-decoration: none;
+    padding: 8px;
+    color: brown;
+    transition: 0.3s;
+}
+
+.button
+{
+    text-align: center;
+    padding-top: 22px;
+    margin-top: 10px;
+    text-align: end;
+}
+.button a
+{
+    text-decoration: none;
+    border: 1px solid brown;
+    border-radius: 10px;
+    padding: 12px;
+    margin: 10px;
+}
+.login-btn
+{
+    color: brown;
+    background: transparent;
+    transition: 1.5s case;
+}
+.login-btn:hover
+ {
+    background-color:#f15370;
+    transform: scale(3.2);
+}
+.register-btn
+{
+    color: white;
+    background-color: rgb(236, 43, 101);
+}
+.register-btn:hover
+ {
+    background-color:rgb(116, 11, 43);
+    transform: scale(3.2);
+}
+/* end header  */
+
+
+.hero-section
+{
+    height: 450px;
+    box-sizing: border-box;
+    background-color:  rgb(252, 233, 236);
+    background-image: url(./weds2.jpg);
+    background-size: cover;
+    background-position: center;
+}
+.content
+{
+    color:black;
+    text-align: center; 
+}
+.content h1,h2
+{
+    color: rgb(85, 20, 20);
+    font-size: 50px;
+    /* font-family: Arial; */
+    font-style:normal; 
+    margin: 10px;
+}
+.content span
+{
+    color:rgb(236, 43, 101);
+}
+.content p
+{
+    color: rgb(85, 20, 20);
+    font-size: 20px;
+
+}
+.find
+{
+    color: white;
+    background-color: rgb(236, 43, 101);
+    font-weight: bold;
+    border: none;
+  
+}
+.explore
+{
+    color: rgb(87, 37, 37);
+    background: transparent;
+    font-weight: bold;
+     border: 1px solid rgb(109, 68, 68);
+}
+.content a
+{
+    text-decoration: none;
+    border-radius: 20px;
+    padding: 15px;
+    margin: 20px;
+}
+ /* hero section end  */
+
+
+ .layout
+{
+    height: 700px;
+    background-color: rgb(252, 233, 236);
+    box-sizing: border-box;
+    text-align: center;
+    color: rgb(54, 28, 28);
+}
+.match
+{
+    width: 1300px;
+    height: 150px;
+    border-radius: 20px;
+    background-color: white;
+    margin-left: 30px;
+    text-align: center;
+}
+.select
+{
+    height: 40px;
+    display: flex;
+}
+.select>section
+{
+    flex: 1;
+    
+}
+.select a
+{
+    color: white;
+    background-color: rgb(236, 43, 101);
+    text-decoration: none;
+    border-radius: 10px;
+    padding: 15px;
+    margin: 20px;
+}
+.row
+{
+    width: 1110px;
+    height: 40px;
+    display: flex;
+}
+.row>section
+{
+    flex: 1;
+}
+.row select
+{
+    width: 100px;
+    padding: 10px;
+    border-radius: 10%;
+}
+
+.cards
+{ 
+    height: 270px;
+    box-sizing: border-box;
+    display: flex;
+}
+.cards>section
+{
+     width: 8%;
+    height: 400px;
+    flex: 1;
+    background-color: white;
+    border-radius: 6%;
+    padding: 8px;
+    margin: 25px;
+}
+.cards img
+{
+   
+    width: 100%;
+    height: 220px;
+    border-radius: 10px;
+
+}
+.cards h3 {
+    text-align: center;
+    color: #603522;
+    font-size: 20px;
+}
+
+.cards p {
+    color: #603522;
+    font-size: 14px;
+    margin: 12px 5px;
+}
+
+.cards button {
+    width: 50%;
+    padding: 12px;
+    background-color: #dc5268;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    font-size: 15px;
+    cursor: pointer;
+}
+.cards button:hover
+ {
+    background-color: #a83d51;
+}
+.choose h1
+{
+    text-align: center;
+    color: #503022;
+}
+.choose-icon
+{
+    display: flex;
+    text-align: center;
+}
+.choose-icon>div
+{
+    flex: 1;
+}
+.choose-icon i {
+    font-size: 40px;
+    color: #754c45;
+    background: #f8d9d9;
+    padding: 20px;
+    border-radius: 50%;
+}
+
+.choose-icon i:hover {
+    transform: scale(1.1);
+    transition: 0.3s;
+}
+.real-stories
+{
+    display: flex;
+      text-align:center;
+}
+.real-stories>section
+{
+    flex: 1;
+}
+.real-stories img
+{
+    width: 70%;
+    height: 250px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 10%;
+    margin: 50px;
+}
+.real-stories h1
+{
+    text-align: justify;
+    margin-top: 70px;
+    color: #503022;
+}
+.real-stories p
+{
+    text-align: justify;
+    /* margin-top: 70px; */
+    color: #503022;
+    font-style: italic;
+    font-weight: bold;
+}
+.real-stories span
+{
+    color: #503022;
+    font-weight: bold;
+    display: block;
+    text-align: left;
+    font-size: 18px;
+}
+.real-stories h4
+{
+ text-align: justify;
+    color: #503022;
+}
+.real-stories i {
+    background-color: transparent;
+    font-size: 20px;
+    color: #dc5268;
+}   
+.footer {
+    background-color: #754c45;
+    color: white;
+    padding: 45px 30px 15px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.footer-box {
+    width: 22%;
+}
+
+.footer-box h2 {
+    color: #f5b6c2;
+    font-size: 25px;
+}
+
+.footer-box h3 {
+    color: #f5b6c2;
+    margin-bottom: 18px;
+}
+
+.footer-box p {
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.footer-box a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    margin-bottom: 12px;
+    font-size: 14px;
+}
+
+.footer-box a:hover {
+    color: #f5b6c2;
+    padding-left: 5px;
+    transition: 0.3s;
+}
+
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid #b58d85;
+    margin-top: 35px;
+    padding-top: 15px;
+    font-size: 13px;
+}
+
